@@ -1,0 +1,7 @@
+appId: ${APP_ID}
+---
+- tapOn: "DevLens"
+- tapOn: "Screen Blueprint"
+- assertVisible: "Design feedback"
+- tapOn: "Save Blueprint"
+- assertVisible: "DevLens"
